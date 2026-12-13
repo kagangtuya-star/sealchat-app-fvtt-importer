@@ -1,0 +1,10 @@
+{
+  "name": "sealchat-fvtt-importer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "从 Foundry VTT 世界和模组导入地图与角色，需要世界级 SealChat VTT 实例。",
+  "repository": "https://github.com/kagangtuya-star/sealchat-app-fvtt-importer",
+  "keywords": ["fvtt", "import", "vtt"],
+  "sealchat": { "release": { "category": "tabletop" } }
+}

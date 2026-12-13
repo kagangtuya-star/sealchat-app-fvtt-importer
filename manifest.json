@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "sealchat-channel-app",
+  "id": "sealchat.app.sealchat-fvtt-importer",
+  "name": "FVTT 导入助手",
+  "version": "0.1.0",
+  "frontend": {
+    "entry": "frontend/index.html",
+    "capabilities": ["context.read", "attachments.upload"]
+  },
+  "interop": {
+    "imports": {
+      "sealchat.app.sealchat-vtt": {
+        "required": true,
+        "apiVersion": "^1.0.0",
+        "rpc": ["import.inspect", "import.prepare", "import.folders", "import.tokens", "import.map", "import.geometry", "import.commit", "import.status"]
+      }
+    }
+  }
+}
