@@ -2,6 +2,8 @@
 
 独立 Channel App，通过 `sealchat.app.sealchat-vtt` 的 `import.*` RPC 写入世界级 VTT，不直接访问其存储。需要支持 Channel App Interop 的宿主、配套 VTT、导入调用与图片上传授权。运行者需要有世界管理权限和当前频道的写权限。
 
+![以潮汐遗迹示例世界展示地图、角色和导入选项](docs/screenshots/selection.webp)
+
 ## 发布与更新
 
 发布 GitHub Release（标签如 `v0.1.0`）后，Actions 自动测试并上传 ZIP 和[更新清单](https://github.com/kagangtuya-star/sealchat-app-fvtt-importer/releases/latest/download/sealchat-app.json)。私有仓库不支持匿名拉取，可登录下载 ZIP 手动安装。请先安装[配套 VTT](https://github.com/kagangtuya-star/sealchat-app-sealvtt/releases/latest)。
@@ -16,6 +18,8 @@
 6. 切换到 VTT 的地图库或棋子库查看。不会自动切换当前地图。角色是 VTT 棋子模板，不是完整的规则角色卡。HP 与临时 HP 默认私密；有独立立绘时，世界管理者可在编辑模板中查看。
 
 导入助手只选择世界级 VTT 实例。地图、棋子库、文件夹和地图初始场景（网格、墙、灯及勾选放置的棋子）由该实例的所有频道共享。切图不改动模板；首次编辑后，该频道单独保存场景进度。同一实例按包 ID、数据来源、类型和文档 ID 去重；重复导入不会覆盖既有编辑，也不会因重新勾选配置而补放棋子。
+
+![列表视图中核对场景尺寸、墙体和灯光](docs/screenshots/preview.webp)
 
 ## 边界
 
